@@ -10,6 +10,19 @@
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
 		<link rel="stylesheet" href="assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="assets/css/noscript.css" /></noscript>
+		<style>
+		/* Let long section headlines wrap on small screens */
+			@media screen and (max-width: 736px) {
+				header.major {
+					width: auto;
+					max-width: 100%;
+				}
+				header.major > :first-child {
+					width: auto;
+					overflow-wrap: break-word;
+				}
+			}
+		</style>
 	</head>
 	<body class="is-preload">
 
